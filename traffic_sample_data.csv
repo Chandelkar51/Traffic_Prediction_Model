@@ -1,0 +1,501 @@
+dateTime,day_of_week,is_weekend,weather,special_event,location,traffic
+2023-01-01 00:00:00,Sunday,1,Clear,None,Highway,NoTraffic
+2023-01-01 00:30:00,Sunday,1,Clear,None,Residential Area,NoTraffic
+2023-01-01 01:00:00,Sunday,1,Clear,None,Suburb,NoTraffic
+2023-01-01 01:30:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-01 02:00:00,Sunday,1,Foggy,None,Downtown,NoTraffic
+2023-01-01 02:30:00,Sunday,1,Rainy,None,Highway,NoTraffic
+2023-01-01 03:00:00,Sunday,1,Rainy,Sports Event,Residential Area,Traffic
+2023-01-01 03:30:00,Sunday,1,Clear,Construction,Business District,NoTraffic
+2023-01-01 04:00:00,Sunday,1,Foggy,Sports Event,Highway,Traffic
+2023-01-01 04:30:00,Sunday,1,Rainy,Construction,Suburb,NoTraffic
+2023-01-01 05:00:00,Sunday,1,Rainy,None,Highway,NoTraffic
+2023-01-01 05:30:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-01 06:00:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-01 06:30:00,Sunday,1,Cloudy,Sports Event,Highway,Traffic
+2023-01-01 07:00:00,Sunday,1,Foggy,Sports Event,Highway,Traffic
+2023-01-01 07:30:00,Sunday,1,Cloudy,None,Suburb,NoTraffic
+2023-01-01 08:00:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-01 08:30:00,Sunday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-01 09:00:00,Sunday,1,Cloudy,None,Business District,NoTraffic
+2023-01-01 09:30:00,Sunday,1,Snowy,None,Business District,Traffic
+2023-01-01 10:00:00,Sunday,1,Clear,None,Downtown,NoTraffic
+2023-01-01 10:30:00,Sunday,1,Rainy,None,Business District,NoTraffic
+2023-01-01 11:00:00,Sunday,1,Rainy,Construction,Suburb,Traffic
+2023-01-01 11:30:00,Sunday,1,Foggy,None,Suburb,NoTraffic
+2023-01-01 12:00:00,Sunday,1,Foggy,Parade,Residential Area,NoTraffic
+2023-01-01 12:30:00,Sunday,1,Rainy,Sports Event,Highway,Traffic
+2023-01-01 13:00:00,Sunday,1,Clear,None,Business District,NoTraffic
+2023-01-01 13:30:00,Sunday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-01 14:00:00,Sunday,1,Foggy,Sports Event,Business District,NoTraffic
+2023-01-01 14:30:00,Sunday,1,Rainy,None,Residential Area,NoTraffic
+2023-01-01 15:00:00,Sunday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-01 15:30:00,Sunday,1,Foggy,None,Downtown,Traffic
+2023-01-01 16:00:00,Sunday,1,Clear,Parade,Highway,Traffic
+2023-01-01 16:30:00,Sunday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-01 17:00:00,Sunday,1,Cloudy,Concert,Business District,NoTraffic
+2023-01-01 17:30:00,Sunday,1,Snowy,None,Business District,Traffic
+2023-01-01 18:00:00,Sunday,1,Clear,None,Highway,NoTraffic
+2023-01-01 18:30:00,Sunday,1,Cloudy,None,Suburb,NoTraffic
+2023-01-01 19:00:00,Sunday,1,Rainy,None,Downtown,NoTraffic
+2023-01-01 19:30:00,Sunday,1,Foggy,Sports Event,Downtown,NoTraffic
+2023-01-01 20:00:00,Sunday,1,Snowy,None,Business District,NoTraffic
+2023-01-01 20:30:00,Sunday,1,Clear,Construction,Highway,Traffic
+2023-01-01 21:00:00,Sunday,1,Snowy,None,Highway,Traffic
+2023-01-01 21:30:00,Sunday,1,Clear,Concert,Downtown,NoTraffic
+2023-01-01 22:00:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-01 22:30:00,Sunday,1,Foggy,None,Suburb,NoTraffic
+2023-01-01 23:00:00,Sunday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-01 23:30:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-02 00:00:00,Monday,0,Cloudy,None,Highway,NoTraffic
+2023-01-02 00:30:00,Monday,0,Snowy,None,Highway,Traffic
+2023-01-02 01:00:00,Monday,0,Clear,None,Residential Area,NoTraffic
+2023-01-02 01:30:00,Monday,0,Clear,None,Residential Area,NoTraffic
+2023-01-02 02:00:00,Monday,0,Cloudy,Parade,Downtown,NoTraffic
+2023-01-02 02:30:00,Monday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-02 03:00:00,Monday,0,Foggy,None,Residential Area,NoTraffic
+2023-01-02 03:30:00,Monday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-02 04:00:00,Monday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-02 04:30:00,Monday,0,Rainy,None,Highway,Traffic
+2023-01-02 05:00:00,Monday,0,Clear,None,Business District,NoTraffic
+2023-01-02 05:30:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-02 06:00:00,Monday,0,Cloudy,Concert,Residential Area,Traffic
+2023-01-02 06:30:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-02 07:00:00,Monday,0,Clear,Sports Event,Residential Area,Traffic
+2023-01-02 07:30:00,Monday,0,Snowy,None,Highway,Traffic
+2023-01-02 08:00:00,Monday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-02 08:30:00,Monday,0,Foggy,Sports Event,Business District,Traffic
+2023-01-02 09:00:00,Monday,0,Cloudy,Sports Event,Suburb,NoTraffic
+2023-01-02 09:30:00,Monday,0,Cloudy,Concert,Highway,Traffic
+2023-01-02 10:00:00,Monday,0,Rainy,None,Downtown,NoTraffic
+2023-01-02 10:30:00,Monday,0,Snowy,None,Business District,NoTraffic
+2023-01-02 11:00:00,Monday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-02 11:30:00,Monday,0,Rainy,None,Downtown,NoTraffic
+2023-01-02 12:00:00,Monday,0,Foggy,None,Residential Area,NoTraffic
+2023-01-02 12:30:00,Monday,0,Clear,Sports Event,Highway,Traffic
+2023-01-02 13:00:00,Monday,0,Clear,None,Business District,NoTraffic
+2023-01-02 13:30:00,Monday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-02 14:00:00,Monday,0,Foggy,None,Downtown,NoTraffic
+2023-01-02 14:30:00,Monday,0,Foggy,Parade,Residential Area,NoTraffic
+2023-01-02 15:00:00,Monday,0,Clear,Parade,Highway,Traffic
+2023-01-02 15:30:00,Monday,0,Rainy,None,Business District,NoTraffic
+2023-01-02 16:00:00,Monday,0,Rainy,None,Suburb,NoTraffic
+2023-01-02 16:30:00,Monday,0,Cloudy,None,Highway,Traffic
+2023-01-02 17:00:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-02 17:30:00,Monday,0,Foggy,None,Highway,Traffic
+2023-01-02 18:00:00,Monday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-02 18:30:00,Monday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-02 19:00:00,Monday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-02 19:30:00,Monday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-02 20:00:00,Monday,0,Foggy,Sports Event,Downtown,Traffic
+2023-01-02 20:30:00,Monday,0,Foggy,None,Business District,Traffic
+2023-01-02 21:00:00,Monday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-02 21:30:00,Monday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-02 22:00:00,Monday,0,Foggy,None,Downtown,NoTraffic
+2023-01-02 22:30:00,Monday,0,Snowy,None,Residential Area,Traffic
+2023-01-02 23:00:00,Monday,0,Snowy,None,Residential Area,Traffic
+2023-01-02 23:30:00,Monday,0,Snowy,Sports Event,Business District,Traffic
+2023-01-03 00:00:00,Tuesday,0,Cloudy,Sports Event,Highway,Traffic
+2023-01-03 00:30:00,Tuesday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-03 01:00:00,Tuesday,0,Cloudy,None,Highway,Traffic
+2023-01-03 01:30:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 02:00:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 02:30:00,Tuesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-03 03:00:00,Tuesday,0,Snowy,Parade,Residential Area,NoTraffic
+2023-01-03 03:30:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-03 04:00:00,Tuesday,0,Foggy,Concert,Residential Area,Traffic
+2023-01-03 04:30:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 05:00:00,Tuesday,0,Snowy,None,Business District,NoTraffic
+2023-01-03 05:30:00,Tuesday,0,Cloudy,Construction,Residential Area,NoTraffic
+2023-01-03 06:00:00,Tuesday,0,Snowy,None,Downtown,NoTraffic
+2023-01-03 06:30:00,Tuesday,0,Snowy,None,Business District,NoTraffic
+2023-01-03 07:00:00,Tuesday,0,Rainy,None,Suburb,NoTraffic
+2023-01-03 07:30:00,Tuesday,0,Rainy,Concert,Business District,Traffic
+2023-01-03 08:00:00,Tuesday,0,Clear,None,Residential Area,NoTraffic
+2023-01-03 08:30:00,Tuesday,0,Rainy,None,Downtown,NoTraffic
+2023-01-03 09:00:00,Tuesday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-03 09:30:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 10:00:00,Tuesday,0,Foggy,Parade,Business District,NoTraffic
+2023-01-03 10:30:00,Tuesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-03 11:00:00,Tuesday,0,Clear,None,Highway,Traffic
+2023-01-03 11:30:00,Tuesday,0,Snowy,Parade,Suburb,NoTraffic
+2023-01-03 12:00:00,Tuesday,0,Cloudy,None,Highway,Traffic
+2023-01-03 12:30:00,Tuesday,0,Foggy,Concert,Highway,Traffic
+2023-01-03 13:00:00,Tuesday,0,Clear,None,Highway,NoTraffic
+2023-01-03 13:30:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-03 14:00:00,Tuesday,0,Cloudy,Concert,Highway,Traffic
+2023-01-03 14:30:00,Tuesday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-03 15:00:00,Tuesday,0,Cloudy,Sports Event,Downtown,Traffic
+2023-01-03 15:30:00,Tuesday,0,Snowy,None,Business District,Traffic
+2023-01-03 16:00:00,Tuesday,0,Snowy,None,Business District,NoTraffic
+2023-01-03 16:30:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-03 17:00:00,Tuesday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-03 17:30:00,Tuesday,0,Cloudy,Concert,Business District,Traffic
+2023-01-03 18:00:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 18:30:00,Tuesday,0,Clear,None,Suburb,NoTraffic
+2023-01-03 19:00:00,Tuesday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-03 19:30:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-03 20:00:00,Tuesday,0,Rainy,Concert,Highway,Traffic
+2023-01-03 20:30:00,Tuesday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-03 21:00:00,Tuesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-03 21:30:00,Tuesday,0,Foggy,Construction,Residential Area,Traffic
+2023-01-03 22:00:00,Tuesday,0,Cloudy,None,Highway,NoTraffic
+2023-01-03 22:30:00,Tuesday,0,Clear,Concert,Suburb,NoTraffic
+2023-01-03 23:00:00,Tuesday,0,Clear,None,Suburb,NoTraffic
+2023-01-03 23:30:00,Tuesday,0,Clear,Sports Event,Residential Area,NoTraffic
+2023-01-04 00:00:00,Wednesday,0,Snowy,None,Suburb,NoTraffic
+2023-01-04 00:30:00,Wednesday,0,Snowy,None,Downtown,NoTraffic
+2023-01-04 01:00:00,Wednesday,0,Clear,None,Downtown,NoTraffic
+2023-01-04 01:30:00,Wednesday,0,Cloudy,Sports Event,Highway,NoTraffic
+2023-01-04 02:00:00,Wednesday,0,Foggy,Concert,Residential Area,Traffic
+2023-01-04 02:30:00,Wednesday,0,Foggy,None,Business District,NoTraffic
+2023-01-04 03:00:00,Wednesday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-04 03:30:00,Wednesday,0,Clear,Parade,Suburb,Traffic
+2023-01-04 04:00:00,Wednesday,0,Rainy,None,Suburb,NoTraffic
+2023-01-04 04:30:00,Wednesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-04 05:00:00,Wednesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-04 05:30:00,Wednesday,0,Rainy,Concert,Business District,NoTraffic
+2023-01-04 06:00:00,Wednesday,0,Rainy,Concert,Residential Area,NoTraffic
+2023-01-04 06:30:00,Wednesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-04 07:00:00,Wednesday,0,Clear,None,Highway,Traffic
+2023-01-04 07:30:00,Wednesday,0,Rainy,None,Business District,NoTraffic
+2023-01-04 08:00:00,Wednesday,0,Rainy,None,Business District,NoTraffic
+2023-01-04 08:30:00,Wednesday,0,Foggy,None,Business District,NoTraffic
+2023-01-04 09:00:00,Wednesday,0,Rainy,None,Suburb,Traffic
+2023-01-04 09:30:00,Wednesday,0,Clear,Construction,Highway,Traffic
+2023-01-04 10:00:00,Wednesday,0,Snowy,None,Business District,NoTraffic
+2023-01-04 10:30:00,Wednesday,0,Foggy,None,Business District,NoTraffic
+2023-01-04 11:00:00,Wednesday,0,Rainy,None,Highway,NoTraffic
+2023-01-04 11:30:00,Wednesday,0,Snowy,None,Highway,Traffic
+2023-01-04 12:00:00,Wednesday,0,Snowy,None,Highway,Traffic
+2023-01-04 12:30:00,Wednesday,0,Foggy,Sports Event,Downtown,Traffic
+2023-01-04 13:00:00,Wednesday,0,Clear,None,Highway,Traffic
+2023-01-04 13:30:00,Wednesday,0,Snowy,Concert,Suburb,Traffic
+2023-01-04 14:00:00,Wednesday,0,Rainy,None,Business District,NoTraffic
+2023-01-04 14:30:00,Wednesday,0,Foggy,Concert,Suburb,Traffic
+2023-01-04 15:00:00,Wednesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-04 15:30:00,Wednesday,0,Clear,None,Suburb,NoTraffic
+2023-01-04 16:00:00,Wednesday,0,Rainy,None,Highway,Traffic
+2023-01-04 16:30:00,Wednesday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-04 17:00:00,Wednesday,0,Cloudy,Parade,Residential Area,NoTraffic
+2023-01-04 17:30:00,Wednesday,0,Clear,None,Business District,NoTraffic
+2023-01-04 18:00:00,Wednesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-04 18:30:00,Wednesday,0,Foggy,None,Business District,NoTraffic
+2023-01-04 19:00:00,Wednesday,0,Foggy,None,Highway,Traffic
+2023-01-04 19:30:00,Wednesday,0,Snowy,Parade,Suburb,Traffic
+2023-01-04 20:00:00,Wednesday,0,Cloudy,Sports Event,Business District,NoTraffic
+2023-01-04 20:30:00,Wednesday,0,Snowy,Concert,Business District,Traffic
+2023-01-04 21:00:00,Wednesday,0,Snowy,Construction,Suburb,Traffic
+2023-01-04 21:30:00,Wednesday,0,Clear,Sports Event,Business District,NoTraffic
+2023-01-04 22:00:00,Wednesday,0,Snowy,None,Suburb,Traffic
+2023-01-04 22:30:00,Wednesday,0,Cloudy,None,Highway,Traffic
+2023-01-04 23:00:00,Wednesday,0,Snowy,None,Highway,Traffic
+2023-01-04 23:30:00,Wednesday,0,Snowy,Sports Event,Downtown,Traffic
+2023-01-05 00:00:00,Thursday,0,Rainy,Construction,Downtown,Traffic
+2023-01-05 00:30:00,Thursday,0,Clear,None,Highway,NoTraffic
+2023-01-05 01:00:00,Thursday,0,Rainy,Concert,Highway,Traffic
+2023-01-05 01:30:00,Thursday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-05 02:00:00,Thursday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-05 02:30:00,Thursday,0,Foggy,None,Business District,Traffic
+2023-01-05 03:00:00,Thursday,0,Cloudy,None,Highway,Traffic
+2023-01-05 03:30:00,Thursday,0,Clear,Sports Event,Business District,NoTraffic
+2023-01-05 04:00:00,Thursday,0,Foggy,None,Business District,NoTraffic
+2023-01-05 04:30:00,Thursday,0,Rainy,None,Business District,NoTraffic
+2023-01-05 05:00:00,Thursday,0,Rainy,None,Business District,NoTraffic
+2023-01-05 05:30:00,Thursday,0,Cloudy,None,Highway,Traffic
+2023-01-05 06:00:00,Thursday,0,Rainy,None,Business District,NoTraffic
+2023-01-05 06:30:00,Thursday,0,Foggy,Sports Event,Downtown,Traffic
+2023-01-05 07:00:00,Thursday,0,Rainy,Concert,Suburb,Traffic
+2023-01-05 07:30:00,Thursday,0,Cloudy,None,Suburb,NoTraffic
+2023-01-05 08:00:00,Thursday,0,Clear,Parade,Downtown,Traffic
+2023-01-05 08:30:00,Thursday,0,Snowy,None,Highway,NoTraffic
+2023-01-05 09:00:00,Thursday,0,Rainy,Concert,Suburb,Traffic
+2023-01-05 09:30:00,Thursday,0,Foggy,Sports Event,Highway,Traffic
+2023-01-05 10:00:00,Thursday,0,Cloudy,None,Business District,NoTraffic
+2023-01-05 10:30:00,Thursday,0,Rainy,Sports Event,Business District,NoTraffic
+2023-01-05 11:00:00,Thursday,0,Cloudy,Sports Event,Business District,Traffic
+2023-01-05 11:30:00,Thursday,0,Clear,Concert,Downtown,NoTraffic
+2023-01-05 12:00:00,Thursday,0,Clear,None,Highway,Traffic
+2023-01-05 12:30:00,Thursday,0,Rainy,None,Suburb,NoTraffic
+2023-01-05 13:00:00,Thursday,0,Foggy,Sports Event,Residential Area,Traffic
+2023-01-05 13:30:00,Thursday,0,Clear,None,Business District,NoTraffic
+2023-01-05 14:00:00,Thursday,0,Snowy,None,Downtown,NoTraffic
+2023-01-05 14:30:00,Thursday,0,Snowy,None,Suburb,Traffic
+2023-01-05 15:00:00,Thursday,0,Snowy,None,Residential Area,Traffic
+2023-01-05 15:30:00,Thursday,0,Cloudy,Sports Event,Downtown,Traffic
+2023-01-05 16:00:00,Thursday,0,Snowy,Parade,Highway,Traffic
+2023-01-05 16:30:00,Thursday,0,Snowy,Construction,Highway,Traffic
+2023-01-05 17:00:00,Thursday,0,Clear,None,Suburb,NoTraffic
+2023-01-05 17:30:00,Thursday,0,Snowy,None,Suburb,Traffic
+2023-01-05 18:00:00,Thursday,0,Clear,Concert,Suburb,NoTraffic
+2023-01-05 18:30:00,Thursday,0,Foggy,None,Residential Area,NoTraffic
+2023-01-05 19:00:00,Thursday,0,Cloudy,Sports Event,Suburb,Traffic
+2023-01-05 19:30:00,Thursday,0,Cloudy,Concert,Residential Area,NoTraffic
+2023-01-05 20:00:00,Thursday,0,Cloudy,Construction,Residential Area,NoTraffic
+2023-01-05 20:30:00,Thursday,0,Cloudy,None,Downtown,NoTraffic
+2023-01-05 21:00:00,Thursday,0,Clear,None,Suburb,NoTraffic
+2023-01-05 21:30:00,Thursday,0,Rainy,None,Highway,NoTraffic
+2023-01-05 22:00:00,Thursday,0,Foggy,None,Downtown,Traffic
+2023-01-05 22:30:00,Thursday,0,Rainy,None,Downtown,Traffic
+2023-01-05 23:00:00,Thursday,0,Cloudy,Parade,Downtown,Traffic
+2023-01-05 23:30:00,Thursday,0,Snowy,None,Downtown,NoTraffic
+2023-01-06 00:00:00,Friday,0,Snowy,None,Downtown,Traffic
+2023-01-06 00:30:00,Friday,0,Clear,Sports Event,Highway,Traffic
+2023-01-06 01:00:00,Friday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-06 01:30:00,Friday,0,Rainy,None,Residential Area,Traffic
+2023-01-06 02:00:00,Friday,0,Snowy,None,Business District,NoTraffic
+2023-01-06 02:30:00,Friday,0,Foggy,Concert,Suburb,Traffic
+2023-01-06 03:00:00,Friday,0,Cloudy,None,Business District,NoTraffic
+2023-01-06 03:30:00,Friday,0,Snowy,Concert,Highway,Traffic
+2023-01-06 04:00:00,Friday,0,Rainy,Construction,Business District,NoTraffic
+2023-01-06 04:30:00,Friday,0,Clear,None,Downtown,NoTraffic
+2023-01-06 05:00:00,Friday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-06 05:30:00,Friday,0,Foggy,None,Downtown,NoTraffic
+2023-01-06 06:00:00,Friday,0,Snowy,Sports Event,Downtown,Traffic
+2023-01-06 06:30:00,Friday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-06 07:00:00,Friday,0,Snowy,None,Downtown,NoTraffic
+2023-01-06 07:30:00,Friday,0,Rainy,None,Highway,Traffic
+2023-01-06 08:00:00,Friday,0,Foggy,Construction,Residential Area,Traffic
+2023-01-06 08:30:00,Friday,0,Clear,None,Highway,NoTraffic
+2023-01-06 09:00:00,Friday,0,Rainy,Concert,Highway,Traffic
+2023-01-06 09:30:00,Friday,0,Cloudy,None,Business District,NoTraffic
+2023-01-06 10:00:00,Friday,0,Cloudy,Concert,Downtown,NoTraffic
+2023-01-06 10:30:00,Friday,0,Foggy,None,Business District,NoTraffic
+2023-01-06 11:00:00,Friday,0,Cloudy,None,Highway,Traffic
+2023-01-06 11:30:00,Friday,0,Clear,Sports Event,Suburb,NoTraffic
+2023-01-06 12:00:00,Friday,0,Foggy,None,Downtown,NoTraffic
+2023-01-06 12:30:00,Friday,0,Snowy,None,Business District,NoTraffic
+2023-01-06 13:00:00,Friday,0,Cloudy,Concert,Downtown,NoTraffic
+2023-01-06 13:30:00,Friday,0,Clear,None,Residential Area,NoTraffic
+2023-01-06 14:00:00,Friday,0,Foggy,None,Downtown,NoTraffic
+2023-01-06 14:30:00,Friday,0,Foggy,None,Suburb,NoTraffic
+2023-01-06 15:00:00,Friday,0,Cloudy,Concert,Highway,Traffic
+2023-01-06 15:30:00,Friday,0,Snowy,Concert,Suburb,NoTraffic
+2023-01-06 16:00:00,Friday,0,Cloudy,None,Highway,NoTraffic
+2023-01-06 16:30:00,Friday,0,Clear,None,Business District,NoTraffic
+2023-01-06 17:00:00,Friday,0,Rainy,None,Residential Area,Traffic
+2023-01-06 17:30:00,Friday,0,Snowy,None,Business District,NoTraffic
+2023-01-06 18:00:00,Friday,0,Cloudy,Sports Event,Residential Area,Traffic
+2023-01-06 18:30:00,Friday,0,Rainy,None,Downtown,NoTraffic
+2023-01-06 19:00:00,Friday,0,Foggy,None,Downtown,NoTraffic
+2023-01-06 19:30:00,Friday,0,Rainy,None,Suburb,NoTraffic
+2023-01-06 20:00:00,Friday,0,Clear,None,Suburb,NoTraffic
+2023-01-06 20:30:00,Friday,0,Rainy,Concert,Suburb,NoTraffic
+2023-01-06 21:00:00,Friday,0,Rainy,None,Residential Area,NoTraffic
+2023-01-06 21:30:00,Friday,0,Clear,None,Business District,NoTraffic
+2023-01-06 22:00:00,Friday,0,Foggy,Concert,Business District,Traffic
+2023-01-06 22:30:00,Friday,0,Foggy,None,Highway,NoTraffic
+2023-01-06 23:00:00,Friday,0,Snowy,None,Highway,Traffic
+2023-01-06 23:30:00,Friday,0,Rainy,None,Highway,Traffic
+2023-01-07 00:00:00,Saturday,1,Clear,None,Highway,NoTraffic
+2023-01-07 00:30:00,Saturday,1,Foggy,None,Business District,Traffic
+2023-01-07 01:00:00,Saturday,1,Foggy,None,Highway,Traffic
+2023-01-07 01:30:00,Saturday,1,Clear,None,Highway,NoTraffic
+2023-01-07 02:00:00,Saturday,1,Cloudy,Concert,Business District,Traffic
+2023-01-07 02:30:00,Saturday,1,Rainy,Parade,Business District,Traffic
+2023-01-07 03:00:00,Saturday,1,Rainy,None,Downtown,NoTraffic
+2023-01-07 03:30:00,Saturday,1,Rainy,Concert,Residential Area,NoTraffic
+2023-01-07 04:00:00,Saturday,1,Cloudy,Parade,Highway,Traffic
+2023-01-07 04:30:00,Saturday,1,Rainy,None,Highway,Traffic
+2023-01-07 05:00:00,Saturday,1,Foggy,None,Highway,Traffic
+2023-01-07 05:30:00,Saturday,1,Snowy,None,Suburb,NoTraffic
+2023-01-07 06:00:00,Saturday,1,Clear,None,Residential Area,NoTraffic
+2023-01-07 06:30:00,Saturday,1,Rainy,Sports Event,Residential Area,NoTraffic
+2023-01-07 07:00:00,Saturday,1,Cloudy,Sports Event,Residential Area,NoTraffic
+2023-01-07 07:30:00,Saturday,1,Snowy,None,Suburb,NoTraffic
+2023-01-07 08:00:00,Saturday,1,Cloudy,None,Highway,Traffic
+2023-01-07 08:30:00,Saturday,1,Foggy,Construction,Business District,Traffic
+2023-01-07 09:00:00,Saturday,1,Snowy,Construction,Suburb,Traffic
+2023-01-07 09:30:00,Saturday,1,Snowy,Sports Event,Residential Area,NoTraffic
+2023-01-07 10:00:00,Saturday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-07 10:30:00,Saturday,1,Clear,Parade,Suburb,Traffic
+2023-01-07 11:00:00,Saturday,1,Clear,None,Business District,NoTraffic
+2023-01-07 11:30:00,Saturday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-07 12:00:00,Saturday,1,Clear,None,Downtown,NoTraffic
+2023-01-07 12:30:00,Saturday,1,Cloudy,None,Business District,NoTraffic
+2023-01-07 13:00:00,Saturday,1,Snowy,None,Downtown,NoTraffic
+2023-01-07 13:30:00,Saturday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-07 14:00:00,Saturday,1,Clear,Concert,Suburb,NoTraffic
+2023-01-07 14:30:00,Saturday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-07 15:00:00,Saturday,1,Clear,Sports Event,Business District,Traffic
+2023-01-07 15:30:00,Saturday,1,Foggy,None,Suburb,NoTraffic
+2023-01-07 16:00:00,Saturday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-07 16:30:00,Saturday,1,Foggy,Construction,Downtown,Traffic
+2023-01-07 17:00:00,Saturday,1,Snowy,None,Business District,NoTraffic
+2023-01-07 17:30:00,Saturday,1,Rainy,Concert,Highway,Traffic
+2023-01-07 18:00:00,Saturday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-07 18:30:00,Saturday,1,Snowy,Construction,Business District,Traffic
+2023-01-07 19:00:00,Saturday,1,Snowy,None,Suburb,NoTraffic
+2023-01-07 19:30:00,Saturday,1,Rainy,Parade,Residential Area,NoTraffic
+2023-01-07 20:00:00,Saturday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-07 20:30:00,Saturday,1,Clear,Concert,Business District,NoTraffic
+2023-01-07 21:00:00,Saturday,1,Snowy,None,Suburb,NoTraffic
+2023-01-07 21:30:00,Saturday,1,Foggy,None,Downtown,NoTraffic
+2023-01-07 22:00:00,Saturday,1,Foggy,Construction,Suburb,Traffic
+2023-01-07 22:30:00,Saturday,1,Clear,None,Highway,Traffic
+2023-01-07 23:00:00,Saturday,1,Snowy,None,Business District,NoTraffic
+2023-01-07 23:30:00,Saturday,1,Rainy,None,Business District,NoTraffic
+2023-01-08 00:00:00,Sunday,1,Snowy,None,Suburb,NoTraffic
+2023-01-08 00:30:00,Sunday,1,Snowy,None,Downtown,NoTraffic
+2023-01-08 01:00:00,Sunday,1,Snowy,Parade,Downtown,Traffic
+2023-01-08 01:30:00,Sunday,1,Rainy,None,Downtown,Traffic
+2023-01-08 02:00:00,Sunday,1,Rainy,None,Highway,NoTraffic
+2023-01-08 02:30:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-08 03:00:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-08 03:30:00,Sunday,1,Clear,None,Downtown,NoTraffic
+2023-01-08 04:00:00,Sunday,1,Snowy,Construction,Highway,Traffic
+2023-01-08 04:30:00,Sunday,1,Rainy,Sports Event,Suburb,NoTraffic
+2023-01-08 05:00:00,Sunday,1,Cloudy,None,Business District,NoTraffic
+2023-01-08 05:30:00,Sunday,1,Foggy,None,Business District,Traffic
+2023-01-08 06:00:00,Sunday,1,Clear,None,Business District,NoTraffic
+2023-01-08 06:30:00,Sunday,1,Snowy,Sports Event,Downtown,NoTraffic
+2023-01-08 07:00:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-08 07:30:00,Sunday,1,Foggy,None,Suburb,NoTraffic
+2023-01-08 08:00:00,Sunday,1,Foggy,None,Suburb,NoTraffic
+2023-01-08 08:30:00,Sunday,1,Rainy,Parade,Residential Area,NoTraffic
+2023-01-08 09:00:00,Sunday,1,Foggy,None,Highway,Traffic
+2023-01-08 09:30:00,Sunday,1,Foggy,Parade,Suburb,NoTraffic
+2023-01-08 10:00:00,Sunday,1,Clear,None,Residential Area,NoTraffic
+2023-01-08 10:30:00,Sunday,1,Foggy,None,Downtown,NoTraffic
+2023-01-08 11:00:00,Sunday,1,Rainy,None,Business District,NoTraffic
+2023-01-08 11:30:00,Sunday,1,Clear,None,Business District,NoTraffic
+2023-01-08 12:00:00,Sunday,1,Cloudy,None,Suburb,NoTraffic
+2023-01-08 12:30:00,Sunday,1,Rainy,Construction,Suburb,Traffic
+2023-01-08 13:00:00,Sunday,1,Snowy,None,Business District,NoTraffic
+2023-01-08 13:30:00,Sunday,1,Clear,None,Business District,NoTraffic
+2023-01-08 14:00:00,Sunday,1,Cloudy,Construction,Suburb,NoTraffic
+2023-01-08 14:30:00,Sunday,1,Cloudy,None,Residential Area,NoTraffic
+2023-01-08 15:00:00,Sunday,1,Rainy,None,Downtown,NoTraffic
+2023-01-08 15:30:00,Sunday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-08 16:00:00,Sunday,1,Snowy,None,Business District,NoTraffic
+2023-01-08 16:30:00,Sunday,1,Snowy,None,Highway,Traffic
+2023-01-08 17:00:00,Sunday,1,Snowy,None,Residential Area,NoTraffic
+2023-01-08 17:30:00,Sunday,1,Rainy,None,Residential Area,NoTraffic
+2023-01-08 18:00:00,Sunday,1,Foggy,None,Downtown,NoTraffic
+2023-01-08 18:30:00,Sunday,1,Foggy,Parade,Suburb,NoTraffic
+2023-01-08 19:00:00,Sunday,1,Clear,None,Highway,NoTraffic
+2023-01-08 19:30:00,Sunday,1,Foggy,Sports Event,Suburb,NoTraffic
+2023-01-08 20:00:00,Sunday,1,Foggy,Concert,Highway,Traffic
+2023-01-08 20:30:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-08 21:00:00,Sunday,1,Rainy,None,Downtown,NoTraffic
+2023-01-08 21:30:00,Sunday,1,Clear,None,Highway,Traffic
+2023-01-08 22:00:00,Sunday,1,Foggy,None,Residential Area,NoTraffic
+2023-01-08 22:30:00,Sunday,1,Cloudy,None,Downtown,NoTraffic
+2023-01-08 23:00:00,Sunday,1,Snowy,None,Suburb,NoTraffic
+2023-01-08 23:30:00,Sunday,1,Foggy,Concert,Business District,NoTraffic
+2023-01-09 00:00:00,Monday,0,Foggy,None,Business District,Traffic
+2023-01-09 00:30:00,Monday,0,Rainy,Construction,Business District,Traffic
+2023-01-09 01:00:00,Monday,0,Rainy,None,Highway,Traffic
+2023-01-09 01:30:00,Monday,0,Cloudy,None,Highway,NoTraffic
+2023-01-09 02:00:00,Monday,0,Rainy,Concert,Business District,Traffic
+2023-01-09 02:30:00,Monday,0,Foggy,Parade,Highway,Traffic
+2023-01-09 03:00:00,Monday,0,Snowy,Sports Event,Business District,Traffic
+2023-01-09 03:30:00,Monday,0,Clear,None,Downtown,NoTraffic
+2023-01-09 04:00:00,Monday,0,Snowy,None,Business District,NoTraffic
+2023-01-09 04:30:00,Monday,0,Foggy,None,Residential Area,NoTraffic
+2023-01-09 05:00:00,Monday,0,Clear,None,Residential Area,NoTraffic
+2023-01-09 05:30:00,Monday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-09 06:00:00,Monday,0,Cloudy,None,Business District,NoTraffic
+2023-01-09 06:30:00,Monday,0,Snowy,None,Suburb,NoTraffic
+2023-01-09 07:00:00,Monday,0,Cloudy,None,Business District,NoTraffic
+2023-01-09 07:30:00,Monday,0,Cloudy,Concert,Highway,Traffic
+2023-01-09 08:00:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-09 08:30:00,Monday,0,Clear,Parade,Suburb,Traffic
+2023-01-09 09:00:00,Monday,0,Cloudy,Parade,Downtown,Traffic
+2023-01-09 09:30:00,Monday,0,Snowy,None,Highway,NoTraffic
+2023-01-09 10:00:00,Monday,0,Foggy,None,Highway,Traffic
+2023-01-09 10:30:00,Monday,0,Foggy,None,Suburb,Traffic
+2023-01-09 11:00:00,Monday,0,Rainy,None,Downtown,NoTraffic
+2023-01-09 11:30:00,Monday,0,Snowy,None,Suburb,NoTraffic
+2023-01-09 12:00:00,Monday,0,Rainy,None,Suburb,NoTraffic
+2023-01-09 12:30:00,Monday,0,Snowy,Sports Event,Residential Area,Traffic
+2023-01-09 13:00:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-09 13:30:00,Monday,0,Rainy,Parade,Downtown,Traffic
+2023-01-09 14:00:00,Monday,0,Snowy,Concert,Highway,Traffic
+2023-01-09 14:30:00,Monday,0,Clear,None,Highway,NoTraffic
+2023-01-09 15:00:00,Monday,0,Clear,None,Suburb,NoTraffic
+2023-01-09 15:30:00,Monday,0,Foggy,Parade,Highway,Traffic
+2023-01-09 16:00:00,Monday,0,Rainy,None,Suburb,NoTraffic
+2023-01-09 16:30:00,Monday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-09 17:00:00,Monday,0,Snowy,Concert,Business District,Traffic
+2023-01-09 17:30:00,Monday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-09 18:00:00,Monday,0,Foggy,None,Highway,NoTraffic
+2023-01-09 18:30:00,Monday,0,Clear,Sports Event,Residential Area,NoTraffic
+2023-01-09 19:00:00,Monday,0,Foggy,None,Highway,Traffic
+2023-01-09 19:30:00,Monday,0,Cloudy,Concert,Business District,NoTraffic
+2023-01-09 20:00:00,Monday,0,Foggy,None,Downtown,NoTraffic
+2023-01-09 20:30:00,Monday,0,Foggy,None,Residential Area,NoTraffic
+2023-01-09 21:00:00,Monday,0,Snowy,None,Highway,NoTraffic
+2023-01-09 21:30:00,Monday,0,Clear,Concert,Residential Area,NoTraffic
+2023-01-09 22:00:00,Monday,0,Snowy,None,Downtown,NoTraffic
+2023-01-09 22:30:00,Monday,0,Clear,Construction,Business District,NoTraffic
+2023-01-09 23:00:00,Monday,0,Snowy,None,Suburb,NoTraffic
+2023-01-09 23:30:00,Monday,0,Snowy,None,Business District,NoTraffic
+2023-01-10 00:00:00,Tuesday,0,Foggy,None,Highway,Traffic
+2023-01-10 00:30:00,Tuesday,0,Snowy,None,Suburb,NoTraffic
+2023-01-10 01:00:00,Tuesday,0,Rainy,None,Residential Area,Traffic
+2023-01-10 01:30:00,Tuesday,0,Snowy,Sports Event,Suburb,Traffic
+2023-01-10 02:00:00,Tuesday,0,Rainy,None,Downtown,NoTraffic
+2023-01-10 02:30:00,Tuesday,0,Foggy,Concert,Downtown,NoTraffic
+2023-01-10 03:00:00,Tuesday,0,Clear,None,Business District,NoTraffic
+2023-01-10 03:30:00,Tuesday,0,Clear,None,Downtown,NoTraffic
+2023-01-10 04:00:00,Tuesday,0,Snowy,None,Suburb,NoTraffic
+2023-01-10 04:30:00,Tuesday,0,Foggy,Construction,Suburb,Traffic
+2023-01-10 05:00:00,Tuesday,0,Foggy,Concert,Highway,Traffic
+2023-01-10 05:30:00,Tuesday,0,Foggy,None,Highway,Traffic
+2023-01-10 06:00:00,Tuesday,0,Foggy,Sports Event,Suburb,Traffic
+2023-01-10 06:30:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-10 07:00:00,Tuesday,0,Snowy,None,Highway,Traffic
+2023-01-10 07:30:00,Tuesday,0,Snowy,None,Suburb,NoTraffic
+2023-01-10 08:00:00,Tuesday,0,Snowy,Parade,Residential Area,Traffic
+2023-01-10 08:30:00,Tuesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-10 09:00:00,Tuesday,0,Rainy,None,Business District,NoTraffic
+2023-01-10 09:30:00,Tuesday,0,Foggy,Concert,Suburb,NoTraffic
+2023-01-10 10:00:00,Tuesday,0,Foggy,None,Downtown,NoTraffic
+2023-01-10 10:30:00,Tuesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-10 11:00:00,Tuesday,0,Clear,None,Suburb,NoTraffic
+2023-01-10 11:30:00,Tuesday,0,Snowy,Parade,Residential Area,Traffic
+2023-01-10 12:00:00,Tuesday,0,Cloudy,None,Highway,Traffic
+2023-01-10 12:30:00,Tuesday,0,Foggy,None,Highway,Traffic
+2023-01-10 13:00:00,Tuesday,0,Snowy,None,Business District,NoTraffic
+2023-01-10 13:30:00,Tuesday,0,Rainy,None,Downtown,Traffic
+2023-01-10 14:00:00,Tuesday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-10 14:30:00,Tuesday,0,Foggy,Concert,Highway,Traffic
+2023-01-10 15:00:00,Tuesday,0,Snowy,None,Suburb,Traffic
+2023-01-10 15:30:00,Tuesday,0,Rainy,None,Business District,Traffic
+2023-01-10 16:00:00,Tuesday,0,Cloudy,Concert,Highway,Traffic
+2023-01-10 16:30:00,Tuesday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-10 17:00:00,Tuesday,0,Clear,Sports Event,Downtown,NoTraffic
+2023-01-10 17:30:00,Tuesday,0,Clear,None,Suburb,NoTraffic
+2023-01-10 18:00:00,Tuesday,0,Cloudy,None,Residential Area,NoTraffic
+2023-01-10 18:30:00,Tuesday,0,Rainy,None,Residential Area,Traffic
+2023-01-10 19:00:00,Tuesday,0,Clear,None,Residential Area,NoTraffic
+2023-01-10 19:30:00,Tuesday,0,Clear,None,Highway,Traffic
+2023-01-10 20:00:00,Tuesday,0,Clear,None,Business District,NoTraffic
+2023-01-10 20:30:00,Tuesday,0,Clear,Parade,Residential Area,NoTraffic
+2023-01-10 21:00:00,Tuesday,0,Cloudy,None,Highway,Traffic
+2023-01-10 21:30:00,Tuesday,0,Snowy,None,Business District,Traffic
+2023-01-10 22:00:00,Tuesday,0,Cloudy,Construction,Suburb,NoTraffic
+2023-01-10 22:30:00,Tuesday,0,Clear,None,Downtown,NoTraffic
+2023-01-10 23:00:00,Tuesday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-10 23:30:00,Tuesday,0,Clear,Concert,Downtown,Traffic
+2023-01-11 00:00:00,Wednesday,0,Snowy,None,Highway,Traffic
+2023-01-11 00:30:00,Wednesday,0,Clear,None,Residential Area,NoTraffic
+2023-01-11 01:00:00,Wednesday,0,Rainy,None,Downtown,NoTraffic
+2023-01-11 01:30:00,Wednesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-11 02:00:00,Wednesday,0,Cloudy,None,Business District,NoTraffic
+2023-01-11 02:30:00,Wednesday,0,Rainy,None,Suburb,Traffic
+2023-01-11 03:00:00,Wednesday,0,Foggy,None,Suburb,NoTraffic
+2023-01-11 03:30:00,Wednesday,0,Rainy,None,Business District,NoTraffic
+2023-01-11 04:00:00,Wednesday,0,Rainy,None,Residential Area,Traffic
+2023-01-11 04:30:00,Wednesday,0,Rainy,None,Highway,Traffic
+2023-01-11 05:00:00,Wednesday,0,Rainy,None,Business District,NoTraffic
+2023-01-11 05:30:00,Wednesday,0,Foggy,None,Downtown,Traffic
+2023-01-11 06:00:00,Wednesday,0,Cloudy,Concert,Downtown,NoTraffic
+2023-01-11 06:30:00,Wednesday,0,Snowy,Concert,Suburb,Traffic
+2023-01-11 07:00:00,Wednesday,0,Clear,None,Highway,Traffic
+2023-01-11 07:30:00,Wednesday,0,Rainy,None,Downtown,NoTraffic
+2023-01-11 08:00:00,Wednesday,0,Snowy,None,Residential Area,NoTraffic
+2023-01-11 08:30:00,Wednesday,0,Clear,None,Residential Area,NoTraffic
+2023-01-11 09:00:00,Wednesday,0,Foggy,None,Highway,Traffic
+2023-01-11 09:30:00,Wednesday,0,Snowy,None,Downtown,Traffic
